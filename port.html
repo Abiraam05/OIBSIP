@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mokasi Dhanunjay | Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top left, #0f2027, #203a43, #2c5364);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: row;
+      max-width: 950px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(0, 255, 153, 0.25);
+      transition: 0.3s ease-in-out;
+    }
+
+    .card:hover {
+      box-shadow: 0 0 35px rgba(0, 255, 153, 0.5);
+      transform: scale(1.01);
+    }
+
+    .left {
+      flex: 1;
+      background: linear-gradient(160deg, #00bf8a, #007c60);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      color: white;
+    }
+
+    .left img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+      box-shadow: 0 0 10px white;
+      margin-bottom: 20px;
+    }
+
+    .left h2 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 22px;
+      margin-bottom: 5px;
+      letter-spacing: 1px;
+    }
+
+    .left p {
+      font-size: 14px;
+      color: #f0f0f0;
+    }
+
+    .right {
+      flex: 2;
+      padding: 40px 30px;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .right h3 {
+      font-family: 'Orbitron', sans-serif;
+      color: #00ffcc;
+      font-size: 26px;
+      margin-bottom: 15px;
+      text-shadow: 0 0 12px #00ffcc;
+    }
+
+    .right p {
+      color: #ccc;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .skill {
+      background-color: rgba(0, 255, 153, 0.08);
+      padding: 8px 16px;
+      border-radius: 20px;
+      border: 1px solid #00ffcc;
+      font-size: 14px;
+      color: #00ffcc;
+      font-family: monospace;
+      letter-spacing: 0.5px;
+      transition: 0.3s;
+    }
+
+    .skill:hover {
+      background-color: #00ffcc;
+      color: #1e1e1e;
+    }
+
+    .contact-btn {
+      margin-top: 30px;
+      padding: 12px 28px;
+      background: transparent;
+      border: 2px solid #00ffcc;
+      border-radius: 30px;
+      font-size: 16px;
+      font-family: 'Orbitron', sans-serif;
+      color: #00ffcc;
+      cursor: pointer;
+      transition: 0.3s ease-in-out;
+    }
+
+    .contact-btn:hover {
+      background: #00ffcc;
+      color: #1e1e1e;
+      box-shadow: 0 0 15px #00ffcc;
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        flex-direction: column;
+      }
+
+      .left, .right {
+        padding: 30px 20px;
+        text-align: center;
+      }
+
+      .skills {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div class="left">
+    <img src="https://images.generated.photos/8X4JJPvKNNU8OgUkBsBZh0uAVQADQZ5wblblq9zprWg/rs:fit:512:512/czM6Ly9nZW5lcmF0ZWRwaG90b3MvMTYxMzExLzAwNjg4NjUuanBn.jpg" alt="Male Student Avatar" />
+    <h2> ChinthaguntaAbiraam</h2>
+    <p>Front-End Developer</p>
+  </div>
+  <div class="right">
+    <h3>Welcome to My Portfolio</h3>
+    <p>
+      I’m Chinthagunta Abiraam, a creative and detail-oriented front-end developer currently pursuing B.Tech.
+      Passionate about modern web technologies and creating user-centric experiences. I specialize in building stylish, functional, and futuristic interfaces.
+    </p>
+
+    <div class="skills">
+      <div class="skill">HTML5</div>
+      <div class="skill">CSS3</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React</div>
+      <div class="skill">Java</div>
+      <div class="skill">Git</div>
+    </div>
+
+    <button class="contact-btn">Contact Me</button>
+  </div>
+</div>
+
+</body>
+</html>
